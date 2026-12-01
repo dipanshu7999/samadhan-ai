@@ -1,16 +1,16 @@
-# React + Vite
+# SamadhanAI — Grievance Root-Cause Intelligence & Repeat-Complaint Prevention
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI-powered root-cause intelligence layer modeled on MP CM Helpline 181 workflows to prevent repeat citizen complaints through systemic clustering, client-side PII redaction, and Human-in-the-Loop (HITL) officer governance.
 
-Currently, two official plugins are available:
+## Key Capabilities
+- **Root-Cause Clustering & Officer Loop:** Separates surface symptoms from systemic root causes with preventive SOP recommendations and officer approval/refinement controls.
+- **Geospatial Repeat Hotspots:** Identifies high-recurrence districts and wards for targeted infrastructure fixes.
+- **Live Bilingual AI Analyzer (Hindi / Hinglish / English):** Performs client-side PII masking (phone numbers, Aadhaar IDs, names) prior to cluster matching and SOP generation.
+- **Auditability & Guardrails:** Advisory-only AI support with zero automated punitive action.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally & Test
+```bash
+npm install
+npm run dev     # Start local dev server
+npm test        # Run automated Vitest + React Testing Library suite
+npm run build   # Build production bundle
